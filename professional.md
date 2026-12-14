@@ -126,6 +126,7 @@ Services](#journal-services)
 
 * **Conference Reviews (In addition
   to TPCs)**
+    * ACM TRUST [ [2027](https://eigtrust.acm.org/trust2027/) ]
     * IEEE INFOCOM [ [2027](https://infocom2027.ieee-infocom.org/),
       [2026](https://infocom2026.ieee-infocom.org/),
       [2025](https://infocom2025.ieee-infocom.org/),
@@ -178,12 +179,14 @@ Services](#journal-services)
 	* [IEEE Aerospace and Electronic Systems Magazine (IEEE AESM)](https://ieee-aess.org/publications/systems-magazine)
 	* [IEEE Internet of Things Magazine](https://www.comsoc.org/publications/magazines/ieee-internet-things-magazine)
 	* [IEEE Access](https://ieeeaccess.ieee.org/)
+    * [ACM Computing Surveys (ACM CSUR)](https://dl.acm.org/magazine/csur)
 	* [ACM Transactions on Asian and Low-Resource Language Information
       Processing](https://dl.acm.org/journal/tallip)
 	* [Elsevier Computer
       Networks](https://www.sciencedirect.com/journal/computer-networks)
     * [Elsevier Ad Hoc
       Networks](https://www.sciencedirect.com/journal/ad-hoc-networks)
+	* [Elsevier Computer Science Review (COSREV)](https://www.sciencedirect.com/journal/computer-science-review)
 	* [Elsevier Journal of Network and Computer
       Applications](https://www.sciencedirect.com/journal/journal-of-network-and-computer-applications)
 	* [Elsevier Blockchain: Research and

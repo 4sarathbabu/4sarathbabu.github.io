@@ -10,9 +10,11 @@
 
 * **Department of Electrical and Computer Engineering, Iowa State University**
     * HON 2900&mdash;*First-Year Honors Mentor Program (Research)* [
-      Spring 2026 ]
-	* CprE/EE/SE 4910&mdash;*Senior Design I* [ Spring 2025, 2026 ]
-	* CprE/EE/SE 4920&mdash;*Senior Design II* [ Fall 2025, 2026 ]
+      Spring 2026, 2027 ]
+	* CprE/EE/SE 4910&mdash;*Senior Design I* [ Spring 2025, Spring
+      2026, Fall 2026 ]
+	* CprE/EE/SE 4920&mdash;*Senior Design II* [ Fall 2025, Fall 2026,
+      Spring 2027]
 	* NSF REU&mdash;*Research Experiences for Undergraduates* (17
       Students) [ Jan 2022&ndash;May 2025 ]
 

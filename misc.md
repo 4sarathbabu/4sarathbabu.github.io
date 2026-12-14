@@ -14,6 +14,8 @@
 
 ### <i class="bi bi-link-45deg"></i> Talks
 
+* "==Blockchains: A Distributed Systems Perspective,==" CPR E/CYB E
+  2300: Cyber Security Fundamentals, ISU, Dec. 2026.
 * "==Real-World Experimental Testbed for 5G and Beyond Communication
   Systems,==" **IEEE Student Branch, IIST,** Oct. 2024.
 * "==WiCI & ARA: Advancing Frontiers of Wireless Innovation in Rural

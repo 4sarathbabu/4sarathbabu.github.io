@@ -478,7 +478,11 @@ Reports](#tech-reports)
 <a id="systems-implementation"></a>
 ###<i class="bi bi-link-45deg"></i>  Systems Implementation
 
-1. "[*ARA wireless living lab*](https://arawireless.org/)" [ Oct
+1. "[*Edge AI for
+  autonomous agricultural
+  vehicles*](https://arawireless.org/salin-247-and-ara-bring-edge-ai-to-autonomous-agricultural-vehicles/)"
+  [ Dec 2026 ]
+6. "[*ARA wireless living lab*](https://arawireless.org/)" [ Oct
    2021&ndash;Current ]
 5. "[*ARA-to-ICICLE: Remote data sourcing for agricultural AI
   processing*](https://arawireless.org/ara-to-icicle-remote-data-sourcing-for-agricultural-ai-processing/)"

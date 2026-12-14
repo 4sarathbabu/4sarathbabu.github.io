@@ -33,6 +33,12 @@ spanning cloud, edge, and wireless platforms.
 
 ### <i class="bi bi-newspaper"></i> Recent News
 
+* [ <span class="red">Dec 2026</span> ] Demo ==[*Edge AI for
+  autonomous agricultural
+  vehicles*](https://arawireless.org/salin-247-and-ara-bring-edge-ai-to-autonomous-agricultural-vehicles/)==
+  in collaboration with [Salin 247](https://salin247.com/) is
+  published in [**ARA blogs**](https://arawireless.org/blog/).
+
 * [ <span class="red">Oct 2026</span> ] Report of ==*Satellite*==
   Working Group, IEEE INGR International Network Generations Roadmap,
   2026 Edition, accepted in [**IEEE Future Networks World Forum
