@@ -92,7 +92,12 @@ Reports](#tech-reports)
 <a id="conferences"></a>
 ###<i class="bi bi-link-45deg"></i> Conferences
 
-1. M. Shahid, T. U. Islam, K. Das, **Sarath Babu**, D. Qiao, A.
+1. I. Bansal, M. Tang, D. Alcantara, and **Sarath Babu**,
+   "==*Geographic generalization of coverage prediction models for
+   rural infrastructure planning*==," accepted in **International
+   Workshop on Mobile Computing Systems and Applications (ACM
+   HotMobile 2027),** Tuczon, AZ, Feb. 2027.
+27. M. Shahid, T. U. Islam, K. Das, **Sarath Babu**, D. Qiao, A.
    Ahmad, J. Song, Z. Zhu, Y. Guan, T. Chakraborty, S. Jog,
    R. Chandra, and H. Zhang, "[*Revisiting TVWS for rural broadband:
    Policy insights from nationwide availability analysis and ARA field

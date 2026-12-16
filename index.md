@@ -33,6 +33,12 @@ spanning cloud, edge, and wireless platforms.
 
 ### <i class="bi bi-newspaper"></i> Recent News
 
+* [ <span class="red">Dec 2026</span> ] Our paper titled
+  "==*Geographic generalization of coverage prediction models for
+  rural infrastructure planning*==," accepted in [**International
+  Workshop on Mobile Computing Systems and Applications (ACM HotMobile
+  2027)**](https://www.hotmobile.org/2027/), Tuczon, AZ, Feb. 2027.
+
 * [ <span class="red">Dec 2026</span> ] Demo ==[*Edge AI for
   autonomous agricultural
   vehicles*](https://arawireless.org/salin-247-and-ara-bring-edge-ai-to-autonomous-agricultural-vehicles/)==
